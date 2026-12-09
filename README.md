@@ -1,5 +1,5 @@
 # programming-lab
 Lab Tasks
-Name: Uzair Bukhari
-Roll NO: Nill
+Name: Syed Muhammad Uzair Bukhari
+Roll NO: SE-2026-39
 Class: First Semester PF
